@@ -1,0 +1,38 @@
+.features div:first-child{
+    width: 331px;
+    height: 122px;
+}
+.features h1{
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 100%;
+    font-family: "inter";
+}
+.featuresOffer{
+    width: 461px;
+    height: 90px;
+}
+.featuresOffer p{
+    font-size: 18px;
+    line-height: 30px;
+    color: #A6A6A6;
+    font-weight: 500;
+}
+.features{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 1180px;
+    height: 122px;
+    align-items: center;
+}
+.features a{
+    background-color: #54BD95;
+    padding: 20px; 
+    border-radius: 70px;
+}
+.featuresContainer{
+    display: flex;
+    justify-content: center;
+   padding:23px 29px;
+}

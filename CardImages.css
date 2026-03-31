@@ -1,0 +1,57 @@
+.imageContainer{
+    width: 364px;
+   
+    display: flex;
+    flex-direction: column;
+}
+.cardImagesText{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1180px;
+}
+.images{
+    display: flex;
+    justify-content: space-between;
+    width: 1180px;
+}
+.image-text{
+    margin-top: 0px;
+    padding: 10px;
+}
+
+.image-text h1{
+    font-weight: semi-bold;
+    font-size: 30px;
+    line-height: 30px;
+}
+
+.image-text p{
+    font-size: 18px;
+    line-height: 30px;
+    color: #A6A6A6;
+}
+
+.cardContainerText{
+      padding:3px 29px;
+      display: flex;
+      justify-content: center;
+
+}
+.cardImages{
+    padding:3px 29px;
+      display: flex;
+      justify-content: center;
+}
+
+
+.containerBenefit{
+    display: flex;
+    width: 1249px;
+    height: 250px;
+    
+}
+.benefitContainer{
+  
+   
+}

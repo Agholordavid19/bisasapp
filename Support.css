@@ -1,3 +1,15 @@
+.support{
+    align-items: center;
+    padding:3px 29px;
+    justify-content: space-between;
+}  
+.supportContainer{
+     display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
 .supportText{
     width: 644px;
     height: 421px;
@@ -47,4 +59,28 @@
     line-height: 100%;
     font-family: "inter";
     color: #A6A6A6;
+}
+.publishing{
+    width: 509px;
+    height: 411px;
+}
+.plan{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.img{
+    margin-top: 20px;
+}
+.plan div h2{
+    font-weight: bold;
+    font-size: 28px;
+    line-height: 100%;
+}
+
+.plan div p{
+    color: #A6A6A6;
+    font-weight: 500;
+    font-size: 18px;
+    list-style: none;
 }
