@@ -1,0 +1,50 @@
+.supportText{
+    width: 644px;
+    height: 421px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.supportText h1{
+    font-weight: 600;
+    font-size: 50px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-family: "inter";
+}
+
+.supportText p{
+    font-size: 16px;
+    line-height: 30px;
+    color: #A6A6A6;
+    letter-spacing: 0%;
+}
+
+.ratings{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.firstRating img{
+    width: 142px;
+    height: 26px;
+
+}
+.firstRating h2{
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 100%;
+    font-family: "inter";  
+}
+
+.firstRating h2 span{
+    font-weight: bolder;
+}
+.firstRating p{
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 100%;
+    font-family: "inter";
+    color: #A6A6A6;
+}

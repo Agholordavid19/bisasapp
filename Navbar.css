@@ -1,0 +1,46 @@
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:3px 29px;
+}
+.container ul{
+    display: flex;
+    list-style: none; 
+}
+
+.middle-nav{
+    display: flex;
+    justify-content: space-evenly;
+    width: 408px;
+    height: 22px;
+}
+
+.last-nav{
+    display: flex;
+    width: 143px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.container a{
+     text-decoration: none;
+     color: #A6A6A6;
+     font-weight: 500;
+     font-style: "inter";
+    font-size: 18px;
+}
+
+.signup{
+    background-color: #54BD95;
+    padding: 10px;
+    border-radius: 10px;
+}
+.signup a{
+    color: #F8F8FA;
+}
+
+.middle-nav li:first-child a {
+    color: black;
+}

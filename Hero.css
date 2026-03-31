@@ -1,0 +1,58 @@
+
+.productivity{
+    width: 555px;
+    height:270px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.productivity h2{
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 90px;
+    color: #333333;
+    margin-bottom: 20px;
+    
+}
+.productivity p{
+    font-size: 20px;
+    line-height: 30px;
+    color: #333333;
+    width: 461px;
+    height: 90px;
+    font-weight: 700;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    height: 642px; 
+
+}
+.freeTrial ul{
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    align-items: center;
+}
+.freeTrial ul li{
+    list-style: none;
+}
+.freeTrial ul li a{
+    text-decoration: none;
+}
+.freeTrial ul li:first-child a{
+    color: white;
+    background-color: #54BD95;
+    height: 62px;
+    width: 165px;
+    padding: 20px;
+    border-radius: 40px;
+}
+.freeTrial ul li:last-child a{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    height: 40px;
+    width: 152px;
+    color: black;
+}
